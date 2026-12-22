@@ -416,14 +416,15 @@ p { margin: 0 0 1em; }
 .papers__stats strong { display: block; font: 700 34px/1 var(--font-title); color: var(--neon); margin-bottom: 4px; }
 .papers__stats span { color: var(--muted); font-size: 14px; }
 .papers__note { font-size: 14px; margin: 0; }
-.papers__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.paper { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; background: rgba(255,255,255,.03); }
-.paper__icon { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--neon); margin-bottom: 14px; }
-.paper__icon svg { width: 24px; height: 24px; fill: none; stroke: #00292b; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
-.paper h4 { font: 700 19px/1.25 var(--font-title); margin: 0 0 6px; }
-.paper__meta { color: var(--neon); font-size: 13px; margin: 0 0 10px; }
-.paper p:last-child { color: var(--muted); font-size: 15px; margin: 0; }
-@media (max-width: 860px) { .papers__grid { grid-template-columns: 1fr; } }
+.tabs { max-width: 1000px; margin: 0 auto; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(255,255,255,.03); overflow: hidden; }
+.tabs__list { display: flex; flex-wrap: wrap; gap: 8px; padding: 16px; border-bottom: 1px solid var(--line); justify-content: center; }
+.tabs__btn { font: 600 14px/1 var(--font-title); color: var(--text); background: transparent; border: 1px solid rgba(31, 255, 140, .4); border-radius: 99px; padding: 10px 16px; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+.tabs__btn:hover { border-color: var(--neon); }
+.tabs__btn[aria-selected="true"] { background: var(--neon); border-color: var(--neon); color: #00292b; }
+.tabs__panel { padding: 22px clamp(18px, 4vw, 40px) 26px; }
+.tabs__panel ol { margin: 0; padding-left: 1.4em; display: grid; gap: 10px; }
+.tabs__panel li { color: var(--text); font-size: 15px; line-height: 1.5; padding-left: 4px; }
+.tabs__panel li::marker { color: var(--neon); font-weight: 700; }
 .figure-frame { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; background: linear-gradient(180deg, rgba(38,196,132,.06), transparent); }
 .framed { border-left: 3px solid var(--neon); padding-left: 22px; color: var(--muted); }
 

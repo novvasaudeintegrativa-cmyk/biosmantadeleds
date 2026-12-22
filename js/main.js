@@ -272,6 +272,34 @@
     tlUpdate();
   }
 
+  /* ---------- Abas dos artigos científicos ---------- */
+  var tabList = document.querySelector("[data-tabs]");
+  if (tabList) {
+    var tabBtns = Array.prototype.slice.call(tabList.querySelectorAll(".tabs__btn"));
+    var tabRoot = tabList.parentNode;
+    var showTab = function (btn) {
+      var key = btn.getAttribute("data-tab");
+      tabBtns.forEach(function (b) {
+        var on = b === btn;
+        b.setAttribute("aria-selected", on ? "true" : "false");
+        b.tabIndex = on ? 0 : -1;
+      });
+      tabRoot.querySelectorAll("[data-tabpanel]").forEach(function (p) {
+        p.hidden = p.getAttribute("data-tabpanel") !== key;
+      });
+    };
+    tabBtns.forEach(function (b, i) {
+      b.addEventListener("click", function () { showTab(b); });
+      b.addEventListener("keydown", function (e) {
+        var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+        if (!d) return;
+        var n = tabBtns[(i + d + tabBtns.length) % tabBtns.length];
+        showTab(n); n.focus();
+      });
+    });
+    showTab(tabBtns[0]);
+  }
+
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 })();
