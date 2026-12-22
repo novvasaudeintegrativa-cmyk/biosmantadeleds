@@ -209,7 +209,7 @@ p { margin: 0 0 1em; }
 .ph strong { display: block; color: var(--text); font-family: var(--font-title); font-size: 19px; margin-bottom: 6px; }
 
 /* ---------- Dr. Conrado ---------- */
-.figure-frame { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; background: #fff; }
+.figure-frame { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; background: linear-gradient(180deg, rgba(38,196,132,.06), transparent); }
 .framed { border-left: 3px solid var(--neon); padding-left: 22px; color: var(--muted); }
 
 /* ---------- Compra ---------- */
