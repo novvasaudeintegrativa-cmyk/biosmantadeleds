@@ -247,6 +247,31 @@
     if (window.dataLayer) window.dataLayer.push({ event: ev });
   });
 
+  /* ---------- Linha do tempo das pesquisas: acende bolinha por bolinha ---------- */
+  var tl = document.querySelector(".studies");
+  var tlBar = tl && tl.querySelector(".studies__progress");
+  if (tl && tlBar) {
+    var tlCards = tl.querySelectorAll(".study");
+    tl.classList.add("is-anim");
+    var tlTick = false;
+    var tlUpdate = function () {
+      tlTick = false;
+      var r = tl.getBoundingClientRect();
+      var fill = Math.max(0, Math.min(r.height, window.innerHeight * 0.6 - r.top));
+      tlBar.style.height = fill + "px";
+      tlCards.forEach(function (c) {
+        var node = c.offsetTop + 45; // centro da bolinha
+        c.classList.toggle("is-on", fill >= node);
+      });
+    };
+    var tlQueue = function () {
+      if (!tlTick) { tlTick = true; requestAnimationFrame(tlUpdate); }
+    };
+    window.addEventListener("scroll", tlQueue, { passive: true });
+    window.addEventListener("resize", tlQueue);
+    tlUpdate();
+  }
+
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 })();
