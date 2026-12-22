@@ -241,7 +241,7 @@ p { margin: 0 0 1em; }
 .areas__lines line.on { stroke: #ff6b60; stroke-width: .35; }
 .areas__lines circle.on { r: .8; }
 .areas__photo { position: absolute; z-index: 1; left: 18%; top: 25.7%; width: 64%; height: auto; filter: drop-shadow(0 25px 40px rgba(0,0,0,.55)); }
-.areas__list { list-style: none; margin: 0; padding: 0; position: relative; z-index: 3; }
+.areas__list { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; z-index: 3; }
 .areas__list li { position: absolute; left: var(--x); top: var(--y); width: 13%; transform: translate(-50%, -50%); }
 .area {
   position: relative; display: block; width: 100%; aspect-ratio: 1; padding: 0; border: 3px solid #fff; border-radius: 50%;
@@ -262,7 +262,7 @@ p { margin: 0 0 1em; }
   .areas { aspect-ratio: auto; }
   .areas__lines { display: none; }
   .areas__photo { position: static; width: 100%; }
-  .areas__list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 20px; }
+  .areas__list { position: static; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 20px; }
   .areas__list li { position: static; width: auto; transform: none; }
   .areas__list li:last-child { grid-column: 2; }
   .area__name { font-size: 12px; }
