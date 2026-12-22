@@ -404,7 +404,7 @@ p { margin: 0 0 1em; }
 .author__facts strong { display: block; font: 700 26px/1 var(--font-title); color: var(--neon); margin-bottom: 4px; }
 .author__facts span { color: var(--muted); font-size: 13px; }
 .author__patent { display: flex; align-items: center; gap: 16px; margin: 0; }
-.author__patent img { width: 130px; border: 1px solid var(--line); border-radius: 10px; padding: 6px; }
+.author__patent img { width: 260px; border: 1px solid var(--line); border-radius: 10px; padding: 6px; }
 .author__patent figcaption { color: var(--muted); font-size: 14px; }
 .figure-frame { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; background: linear-gradient(180deg, rgba(38,196,132,.06), transparent); }
 .framed { border-left: 3px solid var(--neon); padding-left: 22px; color: var(--muted); }
