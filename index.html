@@ -57,57 +57,50 @@
 
   <main id="conteudo">
 
-    <!-- ================= 1. HERO ================= -->
-    <section class="hero" id="topo">
-      <div class="wrap">
-        <div class="hero__text">
-          <span class="eyebrow">Novo · Linha Bios Therapy</span>
-          <h1>Bios Manta <span>de LEDs</span></h1>
-          <p>Luz vermelha e infravermelha de corpo inteiro, com a potência ajustada pelo Dr. Luís Augusto Conrado a partir de anos de experiência com o Bios Therapy.</p>
-          <div class="hero__ctas">
-            <a class="btn btn--primary pulse" href="#comprar" data-track="InitiateCheckout">Quero conhecer</a>
-            <a class="btn btn--ghost" href="https://wa.me/5511971975525?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Bios%20Manta%20de%20LEDs." target="_blank" rel="noopener" data-track="Contact">Falar no WhatsApp</a>
-          </div>
-          <ul class="chips">
-            <li>Corpo inteiro</li>
-            <li>Luz vermelha + infravermelho</li>
-            <li>Autoria do Dr. Conrado</li>
-          </ul>
-        </div>
-        <div class="mat-stage" aria-hidden="true">
-          <svg class="mat" viewBox="0 0 220 450" id="mat-leds">
-            <defs>
-              <filter id="ledGlow" x="-200%" y="-200%" width="500%" height="500%">
-                <feGaussianBlur stdDeviation="1.6" result="b" />
-                <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
-              </filter>
-            </defs>
-          </svg>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= VSL ================= -->
-    <!-- Para ativar: em data-embed, coloque o link de embed do YouTube, ex.: https://www.youtube.com/embed/ID_DO_VIDEO?autoplay=1&rel=0
+    <!-- ================= 1. HERO com VSL ================= -->
+    <!-- VSL: em data-embed, coloque o link de embed do YouTube, ex.: https://www.youtube.com/embed/ID_DO_VIDEO?autoplay=1&rel=0
          e, se quiser, uma capa em data-poster (ex.: assets/img/vsl-poster.jpg) -->
-    <section class="section vsl" id="video">
-      <div class="wrap vsl__inner">
-        <h2 class="reveal">A <span class="hl">Bios Manta de LEDs</span> leva a fototerapia ao corpo inteiro, numa única sessão, com a potência ajustada pelo Dr. Conrado.</h2>
-        <div class="reveal video" data-poster="" data-embed="">
+    <section class="hero" id="topo">
+      <div class="wrap hero__inner">
+        <span class="eyebrow">Novo · Linha Bios Therapy</span>
+        <h1>A <span class="hl">Bios Manta de LEDs</span> leva a fototerapia ao corpo inteiro, numa única sessão, com a potência ajustada pelo Dr. Conrado.</h1>
+        <div class="video" data-poster="" data-embed="">
           <button class="video__play" aria-label="Assistir ao vídeo da Bios Manta de LEDs"></button>
           <span class="video__soon">Vídeo de apresentação em breve</span>
         </div>
-        <p class="reveal">Desenvolvida a partir da experiência com o Bios Therapy, a manta é indicada tanto para quem busca bem-estar e recuperação em casa quanto para profissionais que querem oferecer sessões de corpo inteiro aos seus pacientes.</p>
+        <p>Desenvolvida a partir da experiência com o Bios Therapy, a manta é indicada tanto para quem busca bem-estar e recuperação em casa quanto para profissionais que querem oferecer sessões de corpo inteiro aos seus pacientes.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary pulse" href="#comprar" data-track="InitiateCheckout">Quero conhecer</a>
+          <a class="btn btn--ghost" href="https://wa.me/5511971975525?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Bios%20Manta%20de%20LEDs." target="_blank" rel="noopener" data-track="Contact">Falar no WhatsApp</a>
+        </div>
+        <ul class="chips">
+          <li>Corpo inteiro</li>
+          <li>Luz vermelha + infravermelho</li>
+          <li>Autoria do Dr. Conrado</li>
+        </ul>
       </div>
     </section>
 
     <!-- ================= 2. O QUE É ================= -->
     <section class="section" id="o-que-e">
       <div class="wrap">
-        <div class="center reveal">
-          <span class="eyebrow">O que é</span>
-          <h2 class="h-section">Uma sessão de luz para o <em>corpo todo</em>, de uma vez</h2>
-          <p class="lead">A Bios Manta de LEDs é uma manta flexível, usada deitado, que envolve o corpo da cabeça aos pés. Ela emite luz vermelha e infravermelho próximo, a mesma família de luz do Bios Therapy, agora numa área muito maior. É uma evolução para quem já conhece o aparelho portátil e quer tratar o corpo inteiro na mesma sessão.</p>
+        <div class="intro">
+          <div class="reveal">
+            <span class="eyebrow">O que é</span>
+            <h2 class="h-section">Bios Manta <em>de LEDs</em></h2>
+            <p class="lead">Uma manta flexível, usada deitado, que envolve o corpo da cabeça aos pés. Ela emite luz vermelha e infravermelho próximo, a mesma família de luz do Bios Therapy, agora numa área muito maior.</p>
+            <p class="lead">É a evolução para quem já conhece o aparelho portátil e quer tratar o corpo inteiro na mesma sessão.</p>
+          </div>
+          <div class="mat-stage" aria-hidden="true">
+            <svg class="mat" viewBox="0 0 220 450" id="mat-leds">
+              <defs>
+                <filter id="ledGlow" x="-200%" y="-200%" width="500%" height="500%">
+                  <feGaussianBlur stdDeviation="1.6" result="b" />
+                  <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+                </filter>
+              </defs>
+            </svg>
+          </div>
         </div>
         <div class="stats reveal">
           <div class="stat"><strong data-count="30" data-suffix="+">0</strong><span>anos de experiência do Dr. Conrado em biotecnologia</span></div>
