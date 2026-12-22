@@ -1,0 +1,4 @@
+# Chaves e segredos: nunca vão para o repositório
+.env
+**/.env
+.claude/
