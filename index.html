@@ -154,37 +154,69 @@
           <svg class="body-svg" viewBox="0 0 660 280" role="group" aria-label="Regiões do corpo cobertas pela manta">
             <defs>
               <filter id="zoneGlow" x="-30%" y="-30%" width="160%" height="160%">
-                <feGaussianBlur stdDeviation="6" result="b" />
+                <feGaussianBlur stdDeviation="5" result="b" />
                 <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
               </filter>
+              <linearGradient id="android" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#3f8a87" />
+                <stop offset=".5" stop-color="#1f5f5f" />
+                <stop offset="1" stop-color="#123f41" />
+              </linearGradient>
+              <linearGradient id="androidLit" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ff7a6a" />
+                <stop offset=".5" stop-color="#ff2a2a" />
+                <stop offset="1" stop-color="#a50d14" />
+              </linearGradient>
+              <pattern id="matLeds" width="12" height="12" patternUnits="userSpaceOnUse">
+                <circle cx="6" cy="6" r="1.6" fill="#4a1012" />
+              </pattern>
             </defs>
+            <!-- manta aberta, vista de cima -->
             <rect x="8" y="22" width="644" height="236" rx="20" fill="#120607" stroke="#2a0d0e" stroke-width="2" />
-            <g class="silhouette">
-              <circle cx="72" cy="140" r="34" />
-              <rect x="102" y="128" width="28" height="24" />
-              <rect x="122" y="84" width="190" height="112" rx="30" />
-              <rect x="132" y="52" width="200" height="28" rx="14" />
-              <rect x="132" y="200" width="200" height="28" rx="14" />
-              <rect x="300" y="92" width="84" height="96" rx="26" />
-              <rect x="372" y="98" width="210" height="38" rx="19" />
-              <rect x="372" y="144" width="210" height="38" rx="19" />
-              <rect x="580" y="98" width="40" height="38" rx="12" />
-              <rect x="580" y="144" width="40" height="38" rx="12" />
+            <rect x="14" y="28" width="632" height="224" rx="16" fill="url(#matLeds)" />
+
+            <!-- figura deitada (cabeça à esquerda), cada parte acende com a sua região -->
+            <g class="zone" data-zone="cabeca" tabindex="0" role="button" aria-label="Cabeça e pescoço">
+              <path class="part" d="M30 140c0-20 14-33 34-33 19 0 32 13 32 33s-13 33-32 33c-20 0-34-13-34-33z" />
+              <path class="detail" d="M40 140c0-13 9-21 22-21" />
+              <rect class="part" x="92" y="128" width="22" height="24" rx="8" />
+              <path class="detail" d="M96 134h14M96 140h14M96 146h14" />
             </g>
-            <rect class="zone" data-zone="cabeca" tabindex="0" role="button" aria-label="Cabeça e pescoço" x="32" y="98" width="100" height="84" rx="30" />
             <g class="zone" data-zone="ombros" tabindex="0" role="button" aria-label="Ombros e braços">
-              <rect x="132" y="48" width="200" height="34" rx="16" />
-              <rect x="132" y="198" width="200" height="34" rx="16" />
+              <circle class="part" cx="132" cy="88" r="15" />
+              <circle class="part" cx="132" cy="192" r="15" />
+              <path class="part" d="M140 74 222 62a11 11 0 0 1 3 22l-82 12z" />
+              <path class="part" d="M140 206 222 218a11 11 0 0 0 3-22l-82-12z" />
+              <circle class="joint" cx="226" cy="73" r="8" />
+              <circle class="joint" cx="226" cy="207" r="8" />
+              <path class="part" d="M230 63 300 60a10 10 0 0 1 1 20l-70 3z" />
+              <path class="part" d="M230 217 300 220a10 10 0 0 0 1-20l-70-3z" />
+              <path class="part" d="M304 58c12-3 26 2 28 11s-10 15-24 14z" />
+              <path class="part" d="M304 222c12 3 26-2 28-11s-10-15-24-14z" />
             </g>
-            <rect class="zone" data-zone="tronco" tabindex="0" role="button" aria-label="Costas e tronco" x="136" y="88" width="166" height="104" rx="26" />
-            <rect class="zone" data-zone="lombar" tabindex="0" role="button" aria-label="Lombar e quadril" x="304" y="94" width="74" height="92" rx="22" />
+            <g class="zone" data-zone="tronco" tabindex="0" role="button" aria-label="Costas e tronco">
+              <path class="part" d="M118 102c0-14 12-22 30-22l82 12c12 2 18 9 18 20v56c0 11-6 18-18 20l-82 12c-18 0-30-8-30-22z" />
+              <path class="detail" d="M150 98c22 4 48 4 70 0M150 182c22-4 48-4 70 0M184 104v72" />
+              <path class="detail" d="M200 124h36M200 140h36M200 156h36" />
+            </g>
+            <g class="zone" data-zone="lombar" tabindex="0" role="button" aria-label="Lombar e quadril">
+              <path class="part" d="M252 106l60-6c18 0 30 12 30 30v20c0 18-12 30-30 30l-60-6z" />
+              <path class="detail" d="M270 140h50M296 112v56" />
+            </g>
             <g class="zone" data-zone="pernas" tabindex="0" role="button" aria-label="Coxas, joelhos e pernas">
-              <rect x="384" y="98" width="192" height="38" rx="19" />
-              <rect x="384" y="144" width="192" height="38" rx="19" />
+              <path class="part" d="M346 102 446 104a14 14 0 0 1 0 28l-100 2z" />
+              <path class="part" d="M346 146 446 148a14 14 0 0 1 0 28l-100 2z" />
+              <circle class="joint" cx="455" cy="118" r="11" />
+              <circle class="joint" cx="455" cy="162" r="11" />
+              <path class="part" d="M464 106 566 109a10 10 0 0 1 0 20l-102 3z" />
+              <path class="part" d="M464 150 566 151a10 10 0 0 1 0 20l-102 3z" />
+              <path class="detail" d="M380 118h46M380 162h46M490 119h50M490 161h50" />
             </g>
             <g class="zone" data-zone="pes" tabindex="0" role="button" aria-label="Panturrilhas e pés">
-              <rect x="578" y="96" width="46" height="42" rx="12" />
-              <rect x="578" y="142" width="46" height="42" rx="12" />
+              <circle class="joint" cx="572" cy="119" r="7" />
+              <circle class="joint" cx="572" cy="161" r="7" />
+              <path class="part" d="M580 108c10-6 30-8 40-2 6 4 6 22 0 26-10 6-30 4-40-2z" />
+              <path class="part" d="M580 150c10-6 30-8 40-2 6 4 6 22 0 26-10 6-30 4-40-2z" />
             </g>
           </svg>
           <div>
@@ -459,19 +491,28 @@
       </div>
     </section>
 
-    <!-- ================= 12. DR. CONRADO E PATENTE ================= -->
+    <!-- ================= 12. DR. CONRADO (autoridade) ================= -->
     <section class="section section--alt" id="dr-conrado">
-      <div class="wrap split">
-        <div class="reveal figure-frame">
-          <img src="assets/img/Patente.png" width="1024" height="895" alt="Certificado de patente do equipamento de fototerapia do Dr. Conrado, 2021" loading="lazy" />
-        </div>
+      <div class="wrap author">
+        <div class="author__photo reveal" role="img" aria-label="Dr. Luís Augusto Conrado"></div>
         <div class="reveal">
-          <span class="eyebrow">Autoridade</span>
-          <h2 class="h-section">Do criador do <em>Bios Therapy</em></h2>
+          <span class="eyebrow">Quem desenvolveu</span>
+          <h2 class="h-section">Dr. Luís Augusto <em>Conrado</em></h2>
+          <p class="author__role">Mestre e Doutor em Engenharia Biomédica</p>
           <div class="framed">
-            <p>A Bios Manta de LEDs foi desenvolvida pelo Dr. Luís Augusto Conrado, especialista em engenharia biomédica, com mais de 30 anos de experiência em biotecnologia.</p>
-            <p>Em 2021, o Dr. Conrado conquistou sua patente como inventor de equipamentos e sistemas de fototerapia. A potência da manta foi ajustada a partir da experiência dele com o Bios Therapy.</p>
+            <p>O Dr. Luís Augusto Conrado é um dos maiores especialistas em engenharia biomédica do Brasil, com mais de 30 anos de experiência em biotecnologia, e uma das maiores autoridades em fototerapia no país.</p>
+            <p>É o criador do Bios Therapy, equipamento de fototerapia de LED usado por profissionais da saúde e por pessoas que cuidam do bem-estar em casa. Seu trabalho é validado por décadas de pesquisa científica.</p>
+            <p>Em 2021, conquistou sua patente como inventor de equipamentos e sistemas de fototerapia. A Bios Manta de LEDs nasce dessa experiência: a mesma linha de potência do Bios Therapy, agora no corpo inteiro.</p>
           </div>
+          <ul class="author__facts">
+            <li><strong>30+</strong><span>anos em biotecnologia</span></li>
+            <li><strong>2021</strong><span>patente em fototerapia</span></li>
+            <li><strong>Bios</strong><span>criador do Bios Therapy</span></li>
+          </ul>
+          <figure class="author__patent">
+            <img src="assets/img/Patente.png" width="1024" height="895" alt="Certificado de patente do equipamento de fototerapia do Dr. Conrado, 2021" loading="lazy" />
+            <figcaption>Certificado de patente, INPI, 2021</figcaption>
+          </figure>
         </div>
       </div>
     </section>
