@@ -66,6 +66,26 @@
     if (counter) counter.textContent = leds.length;
   }
 
+  /* ---------- VSL: carrega o YouTube só ao clicar ---------- */
+  document.querySelectorAll(".video").forEach(function (v) {
+    var poster = v.getAttribute("data-poster");
+    if (poster) v.style.backgroundImage = "url('" + poster + "')";
+    var btn = v.querySelector(".video__play");
+    var embed = v.getAttribute("data-embed");
+    if (!btn) return;
+    if (!embed) { btn.disabled = true; return; }
+    v.classList.add("has-embed");
+    btn.addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = embed;
+      f.title = "Vídeo da Bios Manta de LEDs";
+      f.allow = "autoplay; encrypted-media; picture-in-picture";
+      f.allowFullscreen = true;
+      v.appendChild(f);
+      btn.remove();
+    });
+  });
+
   /* ---------- Aparecer ao rolar ---------- */
   var revealEls = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && !reduce) {

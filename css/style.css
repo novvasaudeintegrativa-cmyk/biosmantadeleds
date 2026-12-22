@@ -121,6 +121,30 @@ p { margin: 0 0 1em; }
 .mat .led { fill: #3a0b0b; transition: fill .4s, filter .4s; }
 .mat .led.on { fill: var(--red); filter: url(#ledGlow); }
 
+/* ---------- VSL (igual ao Bios Therapy) ---------- */
+.vsl__inner { max-width: 900px; text-align: center; }
+.vsl h2 { font-size: clamp(24px, 3.2vw, 31px); line-height: 1.3; margin-bottom: 30px; }
+.vsl h2 .hl { color: var(--green); }
+.vsl p { color: var(--muted); margin: 28px auto 0; max-width: 780px; }
+.video {
+  position: relative; overflow: hidden; aspect-ratio: 16 / 9;
+  background: #071f1a center / cover no-repeat; border: 1px solid var(--line);
+  display: grid; place-items: center;
+}
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video__play {
+  width: 84px; height: 58px; border: 0; cursor: pointer; border-radius: 12px;
+  background: #ff0000; display: grid; place-items: center; transition: background .15s;
+}
+.video__play:hover { background: #cc0000; }
+.video__play:disabled { cursor: default; opacity: .55; }
+.video__play::before {
+  content: ""; display: block; border-style: solid; border-width: 11px 0 11px 19px;
+  border-color: transparent transparent transparent #fff; margin-left: 4px;
+}
+.video__soon { position: absolute; bottom: 18px; left: 0; right: 0; color: var(--muted); font-size: 14px; }
+.video.has-embed .video__soon { display: none; }
+
 /* ---------- Números ---------- */
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 40px; }
 .stat { border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 20px; text-align: center; background: rgba(255,255,255,.02); }
@@ -213,20 +237,26 @@ p { margin: 0 0 1em; }
 .framed { border-left: 3px solid var(--neon); padding-left: 22px; color: var(--muted); }
 
 /* ---------- Compra ---------- */
-.buy { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
-.price-card {
-  border: 1px solid var(--green); border-radius: var(--radius); overflow: hidden; background: var(--bg);
-  text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.35);
+.buy { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 48px); align-items: start; }
+.buy-text p { font-family: var(--font-title); font-size: 15px; line-height: 2.1; margin: 0 0 1.6em; }
+.buy-text p.buy-text__lead { color: var(--green); font-weight: 700; font-size: clamp(22px, 2.5vw, 28px); line-height: 1.3; margin-bottom: 1.1em; }
+/* Card de venda igual ao do Bios Therapy */
+.buy-card {
+  width: 100%; text-align: center;
+  background: #051b11; border-bottom: 8px solid var(--neon);
+  padding: clamp(22px, 4vw, 32px);
 }
-.price-card__body { padding: 36px 30px; }
-.price-card h3 { font-size: 26px; }
-.price-card .price { font: 700 48px/1 var(--font-title); color: var(--neon); margin: 16px 0 6px; }
-.price-card .price small { font-size: 18px; color: var(--muted); font-weight: 500; }
-.price-card ul { list-style: none; padding: 0; margin: 22px 0 26px; text-align: left; }
-.price-card li { padding: 8px 0 8px 30px; position: relative; border-bottom: 1px solid rgba(255,255,255,.06); }
-.price-card li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 12px; height: 7px; border-left: 2px solid var(--neon); border-bottom: 2px solid var(--neon); transform: rotate(-45deg); }
-.price-card .btn { width: 100%; }
-.price-card__base { height: 14px; background: var(--green); }
+.buy-card h2 { color: var(--green); text-transform: uppercase; font-size: clamp(18px, 2.6vw, 23px); line-height: 1.2; margin-bottom: 18px; }
+.buy-card__img { width: 100%; margin: 0 auto 18px; background: #fff; }
+.buy-card__lead { color: #fff; font-family: var(--font-title); font-weight: 700; font-size: 18px; line-height: 1.35; }
+.buy-card__installments { font: 700 clamp(26px, 3.4vw, 46px)/1.1 Arial, Helvetica, sans-serif; white-space: nowrap; color: var(--neon); margin: 12px 0; }
+.buy-card__cash { font-family: var(--font-title); font-weight: 700; font-size: 17px; color: var(--neon); margin-bottom: 14px; }
+.buy-card__btn {
+  width: 100%; background: var(--neon); color: #04241a; border-radius: 12px;
+  font-size: 18px; padding: 20px; box-shadow: 0 0 22px rgba(31, 255, 140, .55);
+}
+.buy-card__btn:hover { background: #5dffae; }
+.buy-card__trust { margin: 18px auto 0; }
 
 /* ---------- Garantia e segurança (igual ao Bios Therapy) ---------- */
 .secure { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 48px); align-items: center; }
@@ -306,6 +336,7 @@ p { margin: 0 0 1em; }
   .waves, .secure, .placeholders { grid-template-columns: 1fr; }
   .placeholders .ph { aspect-ratio: 16 / 9; }
 }
+@media (max-width: 960px) { .buy-card__installments { font-size: min(7.2vw, 46px); } }
 @media (max-width: 760px) {
   body { font-size: 16px; }
   .section { padding: 64px 0; }
