@@ -134,6 +134,32 @@
       </div>
     </section>
 
+    <!-- ================= CONTROLADOR ================= -->
+    <section class="section section--alt" id="controle">
+      <div class="wrap">
+        <div class="center reveal">
+          <span class="eyebrow">Controle</span>
+          <h2 class="h-section">Controlador <em>inteligente</em> multifuncional</h2>
+          <p class="lead">Timer com desligamento automático e várias opções de modo, tudo num controle simples.</p>
+        </div>
+        <div class="ctl">
+          <ul class="ctl__col reveal">
+            <li><span class="ctl__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg></span><div><h3>Liga e desliga</h3><p>Pressione e segure o botão central para ligar ou desligar.</p></div></li>
+            <li><span class="ctl__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span><div><h3>Desligamento automático</h3><p>Timer de 10 a 90 minutos, de 10 em 10. A manta desliga sozinha ao fim da sessão.</p></div></li>
+            <li><span class="ctl__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><path d="M7.5 7.5a6.4 6.4 0 0 0 0 9M16.5 7.5a6.4 6.4 0 0 1 0 9M4.6 4.6a10.5 10.5 0 0 0 0 14.8M19.4 4.6a10.5 10.5 0 0 1 0 14.8"/></svg></span><div><h3>Modo pulsado</h3><p>Além da luz contínua, dois modos de luz pulsada.</p></div></li>
+          </ul>
+          <div class="ctl__device reveal">
+            <img src="assets/img/controle.webp" width="228" height="518" alt="Controle da Bios Manta de LEDs com display de potência e tempo e botões PWM, liga/desliga e tempo" loading="lazy" />
+          </div>
+          <ul class="ctl__col reveal">
+            <li><span class="ctl__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V14M9 20V10M14 20V7M19 20V4"/></svg></span><div><h3>5 níveis de potência</h3><p>Ajuste de P1 a P5 nos botões PWM (+ e −).</p></div></li>
+            <li><span class="ctl__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16a8 8 0 1 1 16 0"/><path d="m12 16 4-5"/></svg></span><div><h3>3 modos de luz</h3><p>Toque rápido no botão central: luz contínua, pulsada 10 Hz ou pulsada 40 Hz.</p></div></li>
+            <li><span class="ctl__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><div><h3>Ajuste de tempo</h3><p>Botões TEMPO (+ e −) para escolher a duração da sessão.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= 4. ONDE ATUA (regiões do corpo em círculo) ================= -->
     <section class="section" id="cobertura">
       <div class="wrap">
@@ -335,10 +361,10 @@
             <h3>Operação</h3>
             <table class="specs">
               <tbody>
-              <tr><th scope="row">Modos de pulso</th><td><span class="tag-def">a definir</span> (Hz)</td></tr>
-              <tr><th scope="row">Níveis de intensidade</th><td><span class="tag-def">a definir</span></td></tr>
+              <tr><th scope="row">Modos de luz</th><td>Contínua, pulsada 10 Hz e pulsada 40 Hz</td></tr>
+              <tr><th scope="row">Níveis de potência</th><td>5 (P1 a P5)</td></tr>
               <tr><th scope="row">Tempo de sessão</th><td><span class="tag-def">a definir</span></td></tr>
-              <tr><th scope="row">Timer</th><td>Desligamento automático ao final da sessão</td></tr>
+              <tr><th scope="row">Timer</th><td>10 a 90 min, com desligamento automático</td></tr>
               <tr><th scope="row">Controle</th><td>Controle com display: modo, intensidade e tempo</td></tr>
               <tr><th scope="row">Alimentação</th><td><span class="tag-def">a definir</span> (bivolt 110/220 V)</td></tr>
               </tbody>
@@ -380,12 +406,17 @@
           <span class="eyebrow">Como usar</span>
           <h2 class="h-section">Simples como <em>deitar</em></h2>
         </div>
-        <ol class="steps">
-          <li class="reveal"><h3>Estenda a manta</h3><p>Sobre a cama, a maca ou um colchonete.</p></li>
-          <li class="reveal"><h3>Deite e feche</h3><p>Ajuste a peça da cabeça e feche as laterais.</p></li>
-          <li class="reveal"><h3>Escolha o modo</h3><p>Tipo de luz, pulso e intensidade no controle.</p></li>
-          <li class="reveal"><h3>Defina o tempo</h3><p>O timer desliga sozinho ao fim da sessão. <span class="tag-def">tempo a definir</span></p></li>
-        </ol>
+        <div class="howto">
+          <div class="howto__photo reveal">
+            <img src="assets/img/manta-uso.webp" width="1400" height="743" alt="Mulher deitada na Bios Manta de LEDs durante uma sessão, com óculos de proteção e os LEDs vermelhos acesos" loading="lazy" />
+          </div>
+          <ol class="steps steps--list">
+            <li class="reveal"><h3>Estenda a manta</h3><p>Sobre a cama, a maca ou um colchonete, com o controle ao alcance da mão.</p></li>
+            <li class="reveal"><h3>Deite e cubra o corpo</h3><p>Apoie a cabeça na peça de cabeça e pescoço e cubra o corpo com a manta.</p></li>
+            <li class="reveal"><h3>Escolha o modo e a potência</h3><p>Luz contínua, pulsada 10 Hz ou pulsada 40 Hz, em 5 níveis de potência (P1 a P5).</p></li>
+            <li class="reveal"><h3>Defina o tempo e relaxe</h3><p>Escolha de 10 a 90 minutos. O timer desliga a manta sozinho ao fim da sessão.</p></li>
+          </ol>
+        </div>
         <div class="care">
           <article class="reveal">
             <h3>O que vem na caixa</h3>
