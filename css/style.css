@@ -249,7 +249,17 @@ p { margin: 0 0 1em; }
   background: radial-gradient(circle at 50% 42%, rgba(255, 60, 50, .85), rgba(120, 10, 14, .9) 45%, #1a0607 75%);
   box-shadow: 0 10px 26px rgba(0,0,0,.45); transition: transform .25s, box-shadow .25s, border-color .25s;
 }
-.area__glow { position: absolute; inset: 0; background: radial-gradient(circle, rgba(255, 120, 100, .9) 1.2px, transparent 1.8px) 0 0 / 11px 11px; opacity: .55; }
+.area__glow { position: absolute; inset: 0; background: radial-gradient(circle, rgba(255, 120, 100, .9) 1.2px, transparent 1.8px) 0 0 / 11px 11px; opacity: 0; }
+.area[data-area="pescoco"] { background: #fff url("../assets/img/area-pescoco.webp") center 30% / cover no-repeat; }
+.area[data-area="ombro"] { background: #fff url("../assets/img/area-ombro.webp") center 30% / cover no-repeat; }
+.area[data-area="costas"] { background: #fff url("../assets/img/area-costas.webp") center 30% / cover no-repeat; }
+.area[data-area="cotovelo"] { background: #fff url("../assets/img/area-cotovelo.webp") center 30% / cover no-repeat; }
+.area[data-area="perna"] { background: #fff url("../assets/img/area-perna.webp") center 30% / cover no-repeat; }
+.area[data-area="panturrilha"] { background: #fff url("../assets/img/area-panturrilha.webp") center 30% / cover no-repeat; }
+.area[data-area="abdomen"] { background: #fff url("../assets/img/area-abdomen.webp") center 30% / cover no-repeat; }
+.area[data-area="braco"] { background: #fff url("../assets/img/area-braco.webp") center 30% / cover no-repeat; }
+.area[data-area="joelho"] { background: #fff url("../assets/img/area-joelho.webp") center 30% / cover no-repeat; }
+.area[data-area="tornozelo"] { background: #fff url("../assets/img/area-tornozelo.webp") center 30% / cover no-repeat; }
 .area__name {
   position: absolute; left: 0; right: 0; bottom: 0; padding: 7% 0 11%;
   background: #e3161f; font: 700 clamp(11px, 1.15vw, 15px)/1 var(--font-title);
