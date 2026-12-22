@@ -66,22 +66,30 @@
     <!-- ================= 2. O QUE É ================= -->
     <section class="section" id="o-que-e">
       <div class="wrap">
-        <div class="intro">
-          <div class="reveal">
-            <span class="eyebrow">O que é</span>
-            <h2 class="h-section">Bios Manta <em>de LEDs</em></h2>
-            <p class="lead">Uma manta flexível, usada deitado, que envolve o corpo da cabeça aos pés. Ela emite luz vermelha e infravermelho próximo, a mesma família de luz do Bios Therapy, agora numa área muito maior.</p>
-            <p class="lead">É a evolução para quem já conhece o aparelho portátil e quer tratar o corpo inteiro na mesma sessão.</p>
+        <div class="product">
+          <div class="gallery reveal">
+            <ul class="gallery__thumbs" aria-label="Fotos do aparelho">
+              <li><button type="button" class="active" data-src="assets/img/manta-aparelho.webp" data-alt="Bios Manta de LEDs aberta, com os LEDs vermelhos acesos"><img src="assets/img/manta-aparelho.webp" width="960" height="960" alt="Manta aberta e acesa" /></button></li>
+              <li><button type="button" data-src="assets/img/manta-fechada.webp" data-alt="Bios Manta de LEDs fechada, vista de cima"><img src="assets/img/manta-fechada.webp" width="960" height="960" alt="Manta fechada" loading="lazy" /></button></li>
+            </ul>
+            <div class="gallery__main">
+              <img id="gallery-main" src="assets/img/manta-aparelho.webp" width="960" height="960" alt="Bios Manta de LEDs aberta, com os LEDs vermelhos acesos" />
+            </div>
           </div>
-          <div class="mat-stage" aria-hidden="true">
-            <svg class="mat" viewBox="0 0 220 450" id="mat-leds">
-              <defs>
-                <filter id="ledGlow" x="-200%" y="-200%" width="500%" height="500%">
-                  <feGaussianBlur stdDeviation="1.6" result="b" />
-                  <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
-                </filter>
-              </defs>
-            </svg>
+          <div class="product__info reveal">
+            <span class="eyebrow">O que é</span>
+            <h2 class="product__name">Bios Manta de LEDs</h2>
+            <p class="product__brand">Marca: Bios · Linha Bios Therapy</p>
+            <ul class="badges">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 1.8 3-.2.9 2.9 2.4 1.8-1 2.8 1 2.8-2.4 1.8-.9 2.9-3-.2L12 22l-2.4-1.8-3 .2-.9-2.9L3.3 15.7l1-2.8-1-2.8L5.7 8.3l.9-2.9 3 .2z"/><path class="ck" d="m8.5 12.2 2.4 2.4 4.6-4.8"/></svg><span><strong>Registrado</strong> pela Anvisa</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 1.8 3-.2.9 2.9 2.4 1.8-1 2.8 1 2.8-2.4 1.8-.9 2.9-3-.2L12 22l-2.4-1.8-3 .2-.9-2.9L3.3 15.7l1-2.8-1-2.8L5.7 8.3l.9-2.9 3 .2z"/><path class="ck" d="m8.5 12.2 2.4 2.4 4.6-4.8"/></svg><span><strong>Certificado</strong> pelo Inmetro</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 1.8 3-.2.9 2.9 2.4 1.8-1 2.8 1 2.8-2.4 1.8-.9 2.9-3-.2L12 22l-2.4-1.8-3 .2-.9-2.9L3.3 15.7l1-2.8-1-2.8L5.7 8.3l.9-2.9 3 .2z"/><path class="ck" d="m8.5 12.2 2.4 2.4 4.6-4.8"/></svg><span><strong>Patente</strong> Dr. Conrado</span></li>
+            </ul>
+            <p class="product__desc">Uma manta flexível, usada deitado, que envolve o corpo da cabeça aos pés. Ela emite luz vermelha e infravermelho próximo, a mesma família de luz do Bios Therapy, agora numa área muito maior, com a potência ajustada pelo Dr. Conrado.</p>
+            <div class="product__uses">
+              <a href="#para-quem" class="pill">Uso profissional</a>
+              <a href="#para-quem" class="pill">Uso domiciliar</a>
+            </div>
           </div>
         </div>
         <div class="stats reveal">

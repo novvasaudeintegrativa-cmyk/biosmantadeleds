@@ -86,6 +86,16 @@
     });
   });
 
+  /* ---------- Galeria do aparelho ---------- */
+  var mainImg = document.getElementById("gallery-main");
+  document.querySelectorAll(".gallery__thumbs button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      mainImg.src = b.getAttribute("data-src");
+      mainImg.alt = b.getAttribute("data-alt");
+      document.querySelectorAll(".gallery__thumbs button").forEach(function (x) { x.classList.toggle("active", x === b); });
+    });
+  });
+
   /* ---------- Aparecer ao rolar ---------- */
   var revealEls = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && !reduce) {
