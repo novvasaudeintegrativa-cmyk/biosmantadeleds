@@ -168,6 +168,25 @@
   });
   selectZone("tronco");
 
+  /* ---------- Onde atua: regiões em círculo ---------- */
+  var areaInfo = document.getElementById("area-info");
+  var areaBtns = document.querySelectorAll(".area");
+  function selectArea(btn) {
+    var key = btn.getAttribute("data-area");
+    areaBtns.forEach(function (b) { b.setAttribute("aria-pressed", b === btn); });
+    document.querySelectorAll(".areas__lines [data-area]").forEach(function (el) {
+      el.classList.toggle("on", el.getAttribute("data-area") === key);
+    });
+    if (areaInfo) areaInfo.innerHTML = "<strong>" + btn.textContent.trim() + ".</strong> " + btn.getAttribute("data-text");
+  }
+  areaBtns.forEach(function (b) {
+    b.addEventListener("click", function () { selectArea(b); });
+    b.addEventListener("mouseenter", function () { selectArea(b); });
+    b.addEventListener("focus", function () { selectArea(b); });
+  });
+  var firstArea = document.querySelector('.area[data-area="costas"]');
+  if (firstArea) selectArea(firstArea);
+
   /* ---------- Menu no celular ---------- */
   var toggle = document.querySelector(".nav__toggle");
   var nav = document.getElementById("nav");

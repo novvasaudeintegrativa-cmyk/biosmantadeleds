@@ -134,95 +134,53 @@
       </div>
     </section>
 
-    <!-- ================= 4. COBERTURA DO CORPO ================= -->
+    <!-- ================= 4. ONDE ATUA (regiões do corpo em círculo) ================= -->
     <section class="section" id="cobertura">
       <div class="wrap">
         <div class="center reveal">
-          <span class="eyebrow">Cobertura do corpo</span>
-          <h2 class="h-section">Da cabeça aos <em>pés</em></h2>
-          <p class="lead">Passe o mouse ou toque nas regiões para ver o que a manta cobre.</p>
+          <span class="eyebrow">Onde atua</span>
+          <h2 class="h-section">Luz vermelha no <em>corpo inteiro</em></h2>
+          <p class="lead">Passe o mouse ou toque nas regiões para ver onde a manta atua.</p>
         </div>
-        <div class="body-map reveal">
-          <svg class="body-svg" viewBox="0 0 660 280" role="group" aria-label="Regiões do corpo cobertas pela manta">
-            <defs>
-              <filter id="zoneGlow" x="-30%" y="-30%" width="160%" height="160%">
-                <feGaussianBlur stdDeviation="5" result="b" />
-                <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
-              </filter>
-              <linearGradient id="android" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#3f8a87" />
-                <stop offset=".5" stop-color="#1f5f5f" />
-                <stop offset="1" stop-color="#123f41" />
-              </linearGradient>
-              <linearGradient id="androidLit" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#ff7a6a" />
-                <stop offset=".5" stop-color="#ff2a2a" />
-                <stop offset="1" stop-color="#a50d14" />
-              </linearGradient>
-              <pattern id="matLeds" width="12" height="12" patternUnits="userSpaceOnUse">
-                <circle cx="6" cy="6" r="1.6" fill="#4a1012" />
-              </pattern>
-            </defs>
-            <!-- manta aberta, vista de cima -->
-            <rect x="8" y="22" width="644" height="236" rx="20" fill="#120607" stroke="#2a0d0e" stroke-width="2" />
-            <rect x="14" y="28" width="632" height="224" rx="16" fill="url(#matLeds)" />
-
-            <!-- figura deitada (cabeça à esquerda), cada parte acende com a sua região -->
-            <g class="zone" data-zone="cabeca" tabindex="0" role="button" aria-label="Cabeça e pescoço">
-              <path class="part" d="M30 140c0-20 14-33 34-33 19 0 32 13 32 33s-13 33-32 33c-20 0-34-13-34-33z" />
-              <path class="detail" d="M40 140c0-13 9-21 22-21" />
-              <rect class="part" x="92" y="128" width="22" height="24" rx="8" />
-              <path class="detail" d="M96 134h14M96 140h14M96 146h14" />
-            </g>
-            <g class="zone" data-zone="ombros" tabindex="0" role="button" aria-label="Ombros e braços">
-              <circle class="part" cx="132" cy="88" r="15" />
-              <circle class="part" cx="132" cy="192" r="15" />
-              <path class="part" d="M140 74 222 62a11 11 0 0 1 3 22l-82 12z" />
-              <path class="part" d="M140 206 222 218a11 11 0 0 0 3-22l-82-12z" />
-              <circle class="joint" cx="226" cy="73" r="8" />
-              <circle class="joint" cx="226" cy="207" r="8" />
-              <path class="part" d="M230 63 300 60a10 10 0 0 1 1 20l-70 3z" />
-              <path class="part" d="M230 217 300 220a10 10 0 0 0 1-20l-70-3z" />
-              <path class="part" d="M304 58c12-3 26 2 28 11s-10 15-24 14z" />
-              <path class="part" d="M304 222c12 3 26-2 28-11s-10-15-24-14z" />
-            </g>
-            <g class="zone" data-zone="tronco" tabindex="0" role="button" aria-label="Costas e tronco">
-              <path class="part" d="M118 102c0-14 12-22 30-22l82 12c12 2 18 9 18 20v56c0 11-6 18-18 20l-82 12c-18 0-30-8-30-22z" />
-              <path class="detail" d="M150 98c22 4 48 4 70 0M150 182c22-4 48-4 70 0M184 104v72" />
-              <path class="detail" d="M200 124h36M200 140h36M200 156h36" />
-            </g>
-            <g class="zone" data-zone="lombar" tabindex="0" role="button" aria-label="Lombar e quadril">
-              <path class="part" d="M252 106l60-6c18 0 30 12 30 30v20c0 18-12 30-30 30l-60-6z" />
-              <path class="detail" d="M270 140h50M296 112v56" />
-            </g>
-            <g class="zone" data-zone="pernas" tabindex="0" role="button" aria-label="Coxas, joelhos e pernas">
-              <path class="part" d="M346 102 446 104a14 14 0 0 1 0 28l-100 2z" />
-              <path class="part" d="M346 146 446 148a14 14 0 0 1 0 28l-100 2z" />
-              <circle class="joint" cx="455" cy="118" r="11" />
-              <circle class="joint" cx="455" cy="162" r="11" />
-              <path class="part" d="M464 106 566 109a10 10 0 0 1 0 20l-102 3z" />
-              <path class="part" d="M464 150 566 151a10 10 0 0 1 0 20l-102 3z" />
-              <path class="detail" d="M380 118h46M380 162h46M490 119h50M490 161h50" />
-            </g>
-            <g class="zone" data-zone="pes" tabindex="0" role="button" aria-label="Panturrilhas e pés">
-              <circle class="joint" cx="572" cy="119" r="7" />
-              <circle class="joint" cx="572" cy="161" r="7" />
-              <path class="part" d="M580 108c10-6 30-8 40-2 6 4 6 22 0 26-10 6-30 4-40-2z" />
-              <path class="part" d="M580 150c10-6 30-8 40-2 6 4 6 22 0 26-10 6-30 4-40-2z" />
-            </g>
+        <div class="areas reveal">
+          <svg class="areas__lines" viewBox="0 0 100 70" aria-hidden="true">
+            <ellipse cx="50" cy="35.5" rx="42" ry="28" class="areas__ring" />
+            <line x1="71.4" y1="25.7" x2="82.2" y2="17.5" data-area="pescoco" />
+            <line x1="60.0" y1="26.6" x2="60.9" y2="8.5" data-area="costas" />
+            <line x1="42.8" y1="33.9" x2="35.6" y2="9.2" data-area="perna" />
+            <line x1="30.5" y1="38.5" x2="15.6" y2="19.4" data-area="panturrilha" />
+            <line x1="24.8" y1="40.4" x2="8.0" y2="35.5" data-area="tornozelo" />
+            <line x1="35.9" y1="36.2" x2="17.8" y2="53.5" data-area="joelho" />
+            <line x1="52.4" y1="31.2" x2="39.1" y2="62.5" data-area="abdomen" />
+            <line x1="58.1" y1="31.6" x2="64.4" y2="61.8" data-area="cotovelo" />
+            <line x1="63.9" y1="30.0" x2="84.4" y2="51.6" data-area="braco" />
+            <line x1="71.2" y1="27.2" x2="92.0" y2="35.5" data-area="ombro" />
+            <circle cx="71.4" cy="25.7" r=".45" data-area="pescoco" />
+            <circle cx="60.0" cy="26.6" r=".45" data-area="costas" />
+            <circle cx="42.8" cy="33.9" r=".45" data-area="perna" />
+            <circle cx="30.5" cy="38.5" r=".45" data-area="panturrilha" />
+            <circle cx="24.8" cy="40.4" r=".45" data-area="tornozelo" />
+            <circle cx="35.9" cy="36.2" r=".45" data-area="joelho" />
+            <circle cx="52.4" cy="31.2" r=".45" data-area="abdomen" />
+            <circle cx="58.1" cy="31.6" r=".45" data-area="cotovelo" />
+            <circle cx="63.9" cy="30.0" r=".45" data-area="braco" />
+            <circle cx="71.2" cy="27.2" r=".45" data-area="ombro" />
           </svg>
-          <div>
-            <ul class="zone-list" aria-label="Escolha uma região">
-              <li><button type="button" data-zone="cabeca" aria-pressed="false">Cabeça</button></li>
-              <li><button type="button" data-zone="ombros" aria-pressed="false">Ombros</button></li>
-              <li><button type="button" data-zone="tronco" aria-pressed="false">Tronco</button></li>
-              <li><button type="button" data-zone="lombar" aria-pressed="false">Lombar</button></li>
-              <li><button type="button" data-zone="pernas" aria-pressed="false">Pernas</button></li>
-              <li><button type="button" data-zone="pes" aria-pressed="false">Pés</button></li>
-            </ul>
-            <div class="zone-info" id="zone-info" aria-live="polite"></div>
-          </div>
+          <img class="areas__photo" src="assets/img/manta-uso.webp" width="1400" height="743" alt="Mulher deitada na Bios Manta de LEDs, coberta pela manta, com os LEDs vermelhos acesos" loading="lazy" />
+          <ul class="areas__list">
+            <li style="--x:82.2%;--y:25.0%"><button type="button" class="area" data-area="pescoco" data-text="A tensão cervical do dia a dia, de quem passa horas no computador ou no celular." aria-pressed="false"><span class="area__glow" aria-hidden="true"></span><span class="area__name">Pescoço</span></button></li>
+            <li style="--x:60.9%;--y:12.1%"><button type="button" class="area" data-area="costas" data-text="Toda a musculatura ao longo da coluna, numa única sessão." aria-pressed="false"><span class="area__glow" aria-hidden="true"></span><span class="area__name">Costas</span></button></li>
+            <li style="--x:35.6%;--y:13.1%"><button type="button" class="area" data-area="perna" data-text="Coxas e grandes grupos musculares, muito exigidos em treinos e no dia a dia." aria-pressed="false"><span class="area__glow" aria-hidden="true"></span><span class="area__name">Perna</span></button></li>
+            <li style="--x:15.6%;--y:27.8%"><button type="button" class="area" data-area="panturrilha" data-text="Recuperação depois de corrida, caminhada e longos períodos em pé." aria-pressed="false"><span class="area__glow" aria-hidden="true"></span><span class="area__name">Panturrilha</span></button></li>
+            <li style="--x:8.0%;--y:50.7%"><button type="button" class="area" data-area="tornozelo" data-text="Pés e tornozelos, que sustentam o corpo o dia todo." aria-pressed="false"><span class="area__glow" aria-hidden="true"></span><span class="area__name">Tornozelo</span></button></li>
+            <li style="--x:17.8%;--y:76.4%"><button type="button" class="area" data-area="joelho" data-text="Articulação que recebe o peso do corpo e muito procurada em clínicas." aria-pressed="false"><span class="area__glow" aria-hidden="true"></span><span class="area__name">Joelho</span></button></li>
+            <li style="--x:39.1%;--y:89.4%"><button type="button" class="area" data-area="abdomen" data-text="A região mais estudada da fotobiomodulação. Veja as pesquisas mais abaixo." aria-pressed="false"><span class="area__glow" aria-hidden="true"></span><span class="area__name">Abdômen</span></button></li>
+            <li style="--x:64.4%;--y:88.3%"><button type="button" class="area" data-area="cotovelo" data-text="Articulação muito usada no trabalho repetitivo e nos esportes." aria-pressed="false"><span class="area__glow" aria-hidden="true"></span><span class="area__name">Cotovelo</span></button></li>
+            <li style="--x:84.4%;--y:73.7%"><button type="button" class="area" data-area="braco" data-text="Musculatura dos braços, em sessões de recuperação após esforço." aria-pressed="false"><span class="area__glow" aria-hidden="true"></span><span class="area__name">Braço</span></button></li>
+            <li style="--x:92.0%;--y:50.7%"><button type="button" class="area" data-area="ombro" data-text="Ombros e trapézio, onde se acumula a sobrecarga e a rigidez." aria-pressed="false"><span class="area__glow" aria-hidden="true"></span><span class="area__name">Ombro</span></button></li>
+          </ul>
         </div>
+        <p class="areas__info" id="area-info" aria-live="polite"><strong>Costas.</strong> Toda a musculatura ao longo da coluna, numa única sessão.</p>
       </div>
     </section>
 
