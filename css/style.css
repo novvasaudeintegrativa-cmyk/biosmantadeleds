@@ -233,16 +233,16 @@ p { margin: 0 0 1em; }
 }
 
 /* ---------- Onde atua: regiões em círculo em volta da foto ---------- */
-.areas { position: relative; aspect-ratio: 100 / 70; margin-top: 30px; }
+.areas { position: relative; aspect-ratio: 100 / 85; max-width: 1000px; margin-left: auto; margin-right: auto; margin-top: 30px; }
 .areas__lines { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
 .areas__ring { fill: none; stroke: rgba(38, 196, 132, .25); stroke-width: .25; stroke-dasharray: .6 .9; }
 .areas__lines line { stroke: rgba(255, 120, 110, .55); stroke-width: .22; stroke-dasharray: .5 .7; transition: stroke .25s; }
 .areas__lines circle { fill: #ff3b30; filter: drop-shadow(0 0 1px #ff2a2a); transition: r .25s; }
 .areas__lines line.on { stroke: #ff6b60; stroke-width: .35; }
 .areas__lines circle.on { r: .8; }
-.areas__photo { position: absolute; z-index: 1; left: 18%; top: 25.7%; width: 64%; height: auto; filter: drop-shadow(0 25px 40px rgba(0,0,0,.55)); }
+.areas__photo { position: absolute; z-index: 1; left: 20%; top: 31.3%; width: 60%; height: auto; filter: drop-shadow(0 25px 40px rgba(0,0,0,.55)); }
 .areas__list { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; z-index: 3; }
-.areas__list li { position: absolute; left: var(--x); top: var(--y); width: 13%; transform: translate(-50%, -50%); }
+.areas__list li { position: absolute; left: var(--x); top: var(--y); width: 10.5%; transform: translate(-50%, -50%); }
 .area {
   position: relative; display: block; width: 100%; aspect-ratio: 1; padding: 0; border: 3px solid #fff; border-radius: 50%;
   overflow: hidden; cursor: pointer; color: #fff;
@@ -262,10 +262,10 @@ p { margin: 0 0 1em; }
 .area[data-area="tornozelo"] { background: #fff url("../assets/img/area-tornozelo.webp") center 30% / cover no-repeat; }
 .area__name {
   position: absolute; left: 0; right: 0; bottom: 0; padding: 7% 0 11%;
-  background: #e3161f; font: 700 clamp(11px, 1.15vw, 15px)/1 var(--font-title);
+  background: #8fe8bd; color: #00292b; font: 700 clamp(10px, 1vw, 13px)/1 var(--font-title);
 }
-.area:hover, .area:focus-visible, .area[aria-pressed="true"] { transform: scale(1.05); box-shadow: 0 0 0 4px rgba(255, 60, 50, .35), 0 14px 30px rgba(0,0,0,.5); }
-.area[aria-pressed="true"] { border-color: #ffb3ad; }
+.area:hover, .area:focus-visible, .area[aria-pressed="true"] { transform: scale(1.05); box-shadow: 0 0 0 4px rgba(143, 232, 189, .4), 0 14px 30px rgba(0,0,0,.5); }
+.area[aria-pressed="true"] { border-color: #8fe8bd; }
 .areas__info { max-width: 720px; margin: 10px auto 0; text-align: center; color: var(--muted); font-size: 17px; min-height: 3.2em; }
 .areas__info strong { color: var(--text); }
 @media (max-width: 760px) {
