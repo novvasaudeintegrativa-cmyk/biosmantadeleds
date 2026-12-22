@@ -253,10 +253,10 @@ p { margin: 0 0 1em; }
 .area[data-area="tornozelo"] { background: #fff url("../assets/img/area-tornozelo.webp") center 30% / cover no-repeat; }
 .area__name {
   position: absolute; left: 0; right: 0; bottom: 0; padding: 7% 0 11%;
-  background: #8fe8bd; color: #00292b; font: 700 clamp(10px, 1vw, 13px)/1 var(--font-title);
+  background: var(--neon); color: #00292b; font: 700 clamp(10px, 1vw, 13px)/1 var(--font-title);
 }
-.area:hover, .area:focus-visible, .area[aria-pressed="true"] { transform: scale(1.05); box-shadow: 0 0 0 4px rgba(143, 232, 189, .4), 0 14px 30px rgba(0,0,0,.5); }
-.area[aria-pressed="true"] { border-color: #8fe8bd; }
+.area:hover, .area:focus-visible, .area[aria-pressed="true"] { transform: scale(1.05); box-shadow: 0 0 0 4px rgba(31, 255, 140, .4), 0 14px 30px rgba(0,0,0,.5); }
+.area[aria-pressed="true"] { border-color: var(--neon); }
 .areas__info { max-width: 720px; margin: 10px auto 0; text-align: center; color: var(--muted); font-size: 17px; min-height: 3.2em; }
 .areas__info strong { color: var(--text); }
 @media (max-width: 760px) {
