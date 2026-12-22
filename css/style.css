@@ -174,16 +174,21 @@ p { margin: 0 0 1em; }
 
 /* ---------- Como funciona ---------- */
 .waves { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 44px; }
-.wave-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; background: var(--bg); position: relative; overflow: hidden; }
-.wave-card h3 { font-size: 24px; }
-.wave-card .nm { font: 700 15px/1 var(--font-title); letter-spacing: .1em; color: var(--muted); }
-.wave-card svg { width: 100%; height: 60px; margin: 18px 0 10px; }
-.wave-card path { fill: none; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 8 0; }
-.wave--red path { stroke: var(--red); }
-.wave--ir path { stroke: #b0122d; }
-.wave--pulse path { stroke: var(--neon); }
+.wave-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 34px 28px 30px; background: var(--bg); position: relative; overflow: hidden; text-align: center; }
+.wave-card h3 { font-size: 24px; margin-top: 10px; }
+.wave-card .nm { display: block; font: 700 15px/1 var(--font-title); letter-spacing: .1em; color: var(--neon); }
+.wave-icon { width: 112px; height: 112px; margin: 0 auto 22px; display: grid; place-items: center; border-radius: 50%; overflow: hidden; background: var(--neon); box-shadow: 0 0 0 8px rgba(31, 255, 140, .12), 0 0 30px rgba(31, 255, 140, .35); }
+.wave-card svg { display: block; width: 76%; height: 46px; }
+.wave-card path { fill: none; stroke-width: 4.5px; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.wave--red path { stroke: #e3161f; }
+.wave--ir path { stroke: #8a0a1f; }
+.wave--pulse path { stroke: #00292b; }
 .animated .wave-card path { animation: wave-move 2.4s linear infinite; }
+.animated .wave--ir path { animation-name: wave-move-ir; }
+.animated .wave--pulse path { animation-name: wave-move-pulse; animation-duration: 1.6s; }
 @keyframes wave-move { to { transform: translateX(-60px); } }
+@keyframes wave-move-ir { to { transform: translateX(-120px); } }
+@keyframes wave-move-pulse { to { transform: translateX(-40px); } }
 
 /* ---------- Corpo interativo ---------- */
 .body-map { display: grid; grid-template-columns: 1.1fr .9fr; gap: 50px; align-items: center; margin-top: 30px; }
